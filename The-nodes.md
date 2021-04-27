@@ -1,4 +1,6 @@
-On this page, I'm going to explain all the implemented nodes. In total there are a set of six principal classes:
+On this page, I'm going to explain all the implemented nodes. In total there are a set of six principal classes.
+
+**NOTE:** If you have doubts while working you can just make a double left-click on the node and all his information will be displayed. To see information about his properties just hover it and a panel with a description will be showed.
 
 ## Contents
 
@@ -30,39 +32,179 @@ On this page, I'm going to explain all the implemented nodes. In total there are
 
 ## <a name="basic">Basic</a>
 
+This class covers all the _'basic'_  operations like define numbers, vectors, load textures...
+
 ### <a name="c_number">Constant Number</a>
+This node allows you to create a constant number.
+
+**Properties**
+* number &rarr; The value of the number.
+
 ### <a name="r_number">Random Number</a>
+This node allows you to create a random number. The random number will be changed every frame.
+
+**Properties**
+* min &rarr; The minimum value of the number.
+* max &rarr; The maximum value of the number.
+
 ### <a name="l_text">Load Texture</a>
+This node allows you to load a default texture for the particles of a system or load a custom one from local in that case, you will have to save it because the next time you load the graph, you will need it. Instead of loading a normal texture, atlas and animated textures are supported.
+
+**Properties**
+* default_texture &rarr; If a default texture is loaded, then his name will be saved here.
+* subtextures &rarr; This is to know if the loaded texture is an atlas of textures.
+* textures_x &rarr; The number of textures in the x coordinate of the atlas.
+* textures_y &rarr; The number of textures in the y coordinate of the atlas.
+* animated &rarr; This is to know if the loaded texture is an animated texture.
+* anim_loop &rarr; This option enables the possibility to create a loop of the animation.
+* anim_duration &rarr; If the anim_loop is true, then you can say how many seconds this animation lasts.
+
 ### <a name="l_mesh">Load Mesh</a>
+This node allows you to load a default mesh or load from the internet using an URL. In that case, you will have to save it because the next time you load the graph, you will need it.
+
+**Properties**
+* name &rarr; If a default mesh is loaded, then his name will be saved here.
+* position &rarr; The position of the mesh.
+* scale &rarr; The scale in the components xyz of the mesh.
+* rotation &rarr; The rotation, in degrees, in the components xyz of the mesh.
+* color &rarr; The color of the mesh.
+* visibility &rarr; If the mesh is visible. 
+
 ### <a name="equation">Equation</a>
+This node allows you to create an equation adding points when you click on the black canvas and move them by dragging it. The equation can be used for the modify property node instead of the linear one. A point on the top equals the value to achieve and, on the bottom, the original one
+
+**Properties**
+curve_points &rarr; The points of the equation.
+
 ### <a name="vector_2">Vector 2</a>
+This node allows you to create a vector of two components.
+
+**Properties**
+* x &rarr; The value of the x component.
+* y &rarr; The value of the y component.
+
 ### <a name="vector_3">Vector 3</a>
+This node allows you to create a vector of three components.
+
+**Properties**
+* x &rarr; The value of the x component.
+* y &rarr; The value of the y component.
+* z &rarr; The value of the z component.
+
 ### <a name="vector_4">Vector 4</a>
+This node allows you to create a vector of four components.
+
+**Properties**
+* x &rarr; The value of the x component.
+* y &rarr; The value of the y component.
+* z &rarr; The value of the z component.
+* w &rarr; The value of the w component.
+
 ### <a name="color_picker">Color Picker</a>
+This node allows you to create an RGBA color.
+
+**Properties**
+color &rarr; The RGBA components of the color.
 
 ## <a name="spawn">Spawn</a>
+This class manage the nodes for spawn particles.
 
 ### <a name="emitter">Emitter</a>
+This node allows defining some default values for the particle system.
+
+**Properties**
+* max_particles &rarr; Maximum number of particles allowed.
+* spawn_rate &rarr; How many particles are spawned every frame or time between waves.
+* particles_per_wave &rarr; How many particles are spawned per wave.
+* origin &rarr; The origin of the particles. Can be a point or a mesh.
+* position &rarr; The origin of the particles in point mode.
+* color &rarr; The color of the emitter.
+* show_origin &rarr; Enable/Disable showing the origin of the particles.
+* src_bfact &rarr; Source blending factor.
+* dst_bfact &rarr; Destination blending factor.
+* spawn_mode &rarr; The spawn mode of the system. Can be waves or linear.
+
 ### <a name="sub_emitter">Sub Emitter</a>
+This node allows defining a customizable sub emitter given a system and a condition. The particles will spawn when the condition is meted, by default is when a particle dies.
+
+**Properties**
+* max_particles &rarr; Maximum number of particles allowed.
+* particles_per_wave &rarr; How many particles are spawned per wave.
 
 ## <a name="init">Init</a>
+This class covers all the nodes for set the initial values to the particles.
 
 ### <a name="init_particles">Initialize Particles</a>
+This node initializes every particle of the emitter or sub emitter, given some particle data in the case that no data is given some default values will be used.
+
 ### <a name="p_data">Particle Data</a>
+This node allows defining the values of the particles and assigns a texture to them.
+
+**Properties**
+* max_speed &rarr; The maximum speed of the particle.
+* min_speed &rarr; The minimum speed of the particle.
+* max_size &rarr; The maximum size of the particle.
+* min_size &rarr; The minimum size of the particle.
+* max_life_time &rarr; The maximum lifetime of the particle in seconds.
+* min_life_time &rarr; The minimum lifetime of the particle in seconds.
+* color &rarr; The color of the particle.
 
 ## <a name="forces">Forces</a>
+Inside this class they are all the implemented external forces that can be applied to the system.
 
 ### <a name="gravity">Gravity</a>
+This node creates a global force that affects all the particles of a given system. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
+
+**Properties**
+* direction &rarr; The direction in which the particles will be moved.
+* strength &rarr; The strength that will displace the particles.
+
 ### <a name="vortex">Vortex</a>
+This node creates a circular force that affects the particles of a given system depending on how far they are from the origin of the vortex. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
+
+**Properties**
+* position &rarr; The origin of the vortex.
+* angular_speed &rarr; The rotative strength that will displace the particles.
+* scale &rarr; The vortex area of effect.
+* color &rarr; The color of the vortex origin.
+
 ### <a name="magnet_point">Magnet Point</a>
+This node defines a point that creates a force repelling or attracting the particles of a given system depending on how far they are from their origin. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
+
+**Properties**
+* position &rarr; The origin of the magnet point.
+* strength &rarr; The strength that will displace the particles. If is positive will repel and negative attract.
+* scale &rarr; The magnet point area of effect.
+* color &rarr; The color of the magnet point origin.
 
 ## <a name="conditions">Conditions</a>
+This class have nodes for manage the conditions.
 
 ### <a name="c_conditions">Create Condition</a>
+This node defines a condition and checks for every particle in the system if it's meted. It will only check for a sub emitter particles if the connection comes from a init node that initializes his particles.
+
+**Properties**
+* system_property &rarr; The tested property of the particle.
+* condition &rarr; What kind of operator will be used for the check.
+* is_one_time &rarr; If only can be meted one time per particle.
+* value &rarr; The value we want to use for the check.
+
 ### <a name="m_conditions">Merge Conditions</a>
+This node allows merging two conditions and checks what particles met the new condition.
+
+**Properties**
+* merge_mode &rarr; What kind of merge will be used, with And the particle must meet both conditions and with Or just one.
 
 ## <a name="modify">Modify</a>
+This class cover all the properties modifications.
 
 ### <a name="m_property">Modify Property</a>
+This node allows modifying one property of the particles given a condition and an equation. By default, the condition is true for all the particles, and the equation is linear. It will only modify properties for sub emitter particles if the connection comes from a init node that initializes his particles.
 
-
+**Properties**
+* changed_properties &rarr; What property will be changed.
+* application_mode &rarr; What operation will be done with the new value.
+* modification_mode &rarr; If the property will change along the particle lifetime or depending some times defined manually.
+* user_defined_seconds &rarr; How many seconds until achieving the new value.
+* user_defined_start &rarr; How many seconds until start to make the changes.
+* new_value &rarr; The new value of the property.

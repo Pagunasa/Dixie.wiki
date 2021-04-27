@@ -4,7 +4,7 @@ Dixie is the result of my final degree project, an online graph-oriented particl
 * **[Litegl.js](https://github.com/jagenjo/litegl.js?files=1)**  &rarr; A library that simplifies working with WebGL without the low-level calls but without losing any freedom.
 * **[Litegraph.js](https://github.com/jagenjo/litegl.js?files=1)**  &rarr; A library to create graphs in the browser similar to Unreal Blueprints.
 
-[Learn more about the online editor here :books:](/the-editor/)
+[Learn more about the online editor here :books:](https://github.com/Pagunasa/tfg-gmj/wiki/The-editor)
 
 **Fell the interoperability!** &rarr; Use the API to import the work done to your environment. [Learn more here :books:]()  
 **ThreeDixie** &rarr; The official support for Three.js allows a cleanly and easily way to import your particles. [Learn more here :books:]() 

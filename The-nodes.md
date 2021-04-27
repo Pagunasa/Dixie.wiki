@@ -113,6 +113,8 @@ This node allows you to create an RGBA color.
 |--|--|
 | color &rarr; The RGBA components of the color. | Color &rarr; The color object. |
 
+<br/>
+
 ## <a name="spawn">Spawn</a>
 This class manage the nodes for spawn particles.
 
@@ -167,15 +169,17 @@ This node allows defining the values of the particles and assigns a texture to t
 | Color &rarr; The color of the particle. | color &rarr; The color of the particle. | |
 | Texture &rarr; The texture of the particle. | | |
 
+<br/>
+
 ## <a name="forces">Forces</a>
-Inside this class they are all the implemented external forces that can be applied to the system.
+Inside this class, they are all the implemented external forces that can be applied to the system.
 
 ### <a name="gravity">Gravity</a>
 This node creates a global force that affects all the particles of a given system. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
 
 | Inputs | Properties| Outputs |
 |--|--|--|
-| Particle system &rarr; The particle system which particles will be afected by the gravity. | direction &rarr; The direction in which the particles will be moved. | Particle system &rarr; The particle system object. |
+| Particle system &rarr; The particle system in which particles will be affected by the gravity. | direction &rarr; The direction in which the particles will be moved. | Particle system &rarr; The particle system object. |
 | Condition &rarr; The condition when the particles will be affected by the gravity.| strength &rarr; The strength that will displace the particles. | |
 | Direction &rarr; The direction in which the particles will be moved. | | |
 | Strength &rarr; The strength that will displace the particles. | | |
@@ -185,7 +189,7 @@ This node creates a circular force that affects the particles of a given system 
 
 | Inputs | Properties| Outputs |
 |--|--|--|
-| Particle system &rarr; The particle system which particles will be afected by the vortex. | position &rarr; The origin of the vortex. | Particle system &rarr; The particle system object. |
+| Particle system &rarr; The particle system in which particles will be affected by the vortex. | position &rarr; The origin of the vortex. | Particle system &rarr; The particle system object. |
 | Condition &rarr; The condition when the particles will be affected by the vortex.| angular_speed &rarr; The rotative strength that will displace the particles. | |
 | Position &rarr; The origin of the vortex. | scale &rarr; The vortex area of effect. | |
 | Angular speed &rarr; The rotative strength that will displace the particles. | color &rarr; The color of the vortex origin. | |
@@ -197,12 +201,14 @@ This node defines a point that creates a force repelling or attracting the parti
 
 | Inputs | Properties| Outputs |
 |--|--|--|
-| Particle system &rarr; The particle system which particles will be afected by the magnet point. | position &rarr; The origin of the magnet point. | Particle system &rarr; The particle system object. |
+| Particle system &rarr; The particle system in which particles will be affected by the magnet point. | position &rarr; The origin of the magnet point. | Particle system &rarr; The particle system object. |
 | Condition &rarr; The condition when the particles will be affected by the magnet point.| strength &rarr; The strength that will displace the particles. If is positive will repel and negative attract. | |
 | Position &rarr; The origin of the magnet point. | scale &rarr; The magnet point area of effect. | |
 |Strength &rarr; The strength that will displace the particles. If is positive will repel and negative attract. | color &rarr; The color of the magnet point origin. | |
 | Scale &rarr; The magnet point area of effect. | | |
 | Color &rarr; The color of the magnet point. | | |
+
+<br/>
 
 ## <a name="conditions">Conditions</a>
 This class have nodes for manage the conditions.
@@ -212,7 +218,7 @@ This node defines a condition and checks for every particle in the system if it'
 
 | Inputs | Properties| Outputs |
 |--|--|--|
-| Particle system &rarr; The particle system which the condition will be tested. | system_property &rarr; The tested property of the particle. | Condition &rarr; The condition object. |
+| Particle system &rarr; The particle system in which the condition will be tested. | system_property &rarr; The tested property of the particle. | Condition &rarr; The condition object. |
 | Speed/Life time/Size &rarr; The value we want to use for the check. | condition &rarr; What kind of operator will be used for the check. | |
 | | is_one_time &rarr; If only can be meted one time per particle. | |
 | |value &rarr; The value we want to use for the check. | |
@@ -222,8 +228,10 @@ This node allows merging two conditions and checks what particles met the new co
 
 | Inputs | Properties| Outputs |
 |--|--|--|
-| Conditon 1 &rarr; The first condition to be merged. | merge_mode &rarr; What kind of merge will be used, with And the particle must meet both conditions and with Or just one. | Condition &rarr; The condition object. |
+| Condition 1 &rarr; The first condition to be merged. | merge_mode &rarr; What kind of merge will be used, with And the particle must meet both conditions and with Or just one. | Condition &rarr; The condition object. |
 | Condition 2 &rarr; The second condition to be merged. |  | |
+
+<br/>
 
 ## <a name="modify">Modify</a>
 This class cover all the properties modifications.
@@ -233,7 +241,7 @@ This node allows modifying one property of the particles given a condition and a
 
 | Inputs | Properties| Outputs |
 |--|--|--|
-| Particle system &rarr; The particle system which particles will be afected by the modification. | changed_properties &rarr; What property will be changed. | Particle system &rarr; The particle system object. |
+| Particle system &rarr; The particle system in which particles will be affected by the modification. | changed_properties &rarr; What property will be changed. | Particle system &rarr; The particle system object. |
 | Condition → The condition when the particles will be affected by the modification. | application_mode &rarr; What operation will be done with the new value. | |
 | Change equation &rarr; The equation that represents how the particles will change. | modification_mode &rarr; If the property will change along the particle lifetime or depending some times defined manually. | |
 | New _whatever_ &rarr; The new value of the property. | user_defined_seconds &rarr; How many seconds until achieving the new value. | | 

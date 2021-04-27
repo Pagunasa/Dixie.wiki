@@ -1,6 +1,6 @@
 On this page, I'm going to explain how the editor works. The covered topics will be:
 
-* [¿What is a graph-based system?](#¿what-is-a-graph-based-system?)
+* [¿What is a graph-based system?](#¿what-is-a-system?)
 * Interface
 * Camera controls
 * Loading, saving and exporting
@@ -17,4 +17,4 @@ Nunc dapibus efficitur massa a tempor. Donec id enim iaculis lorem tincidunt por
 
 Etiam erat leo, rutrum auctor ligula sed, luctus dapibus purus. Cras non nulla non quam commodo consequat. Donec finibus turpis rhoncus ullamcorper fringilla. Nunc auctor blandit metus, ut pharetra tellus tristique quis. Morbi euismod, purus eu finibus congue, est ex tincidunt magna, quis pulvinar odio velit placerat lorem. Duis sollicitudin quam velit, non dictum diam consectetur sed. Nulla vulputate ac purus vitae efficitur.
 
-## ¿What is a graph-based system?
+## ¿What is a system?

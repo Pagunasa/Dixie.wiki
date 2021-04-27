@@ -1,4 +1,4 @@
-##Contents
+## Contents
 
 * [¿What is a graph-based system?](#system)
 * [Interface](#interface)

@@ -74,7 +74,7 @@ This node allows you to load a default mesh or load from the internet using an U
 This node allows you to create an equation adding points when you click on the black canvas and move them by dragging it. The equation can be used for the modify property node instead of the linear one. A point on the top equals the value to achieve and, on the bottom, the original one
 
 **Properties**
-curve_points &rarr; The points of the equation.
+* curve_points &rarr; The points of the equation.
 
 ### <a name="vector_2">Vector 2</a>
 This node allows you to create a vector of two components.

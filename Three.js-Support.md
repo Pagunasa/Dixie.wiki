@@ -6,4 +6,4 @@ The official support for Three.js allows a cleanly and easily way to import your
 
 ## <a name="instalation">Instalation</a>
 
-## <a name="Implementation">Implementation</<a>
+## <a name="Implementation">Implementation</a>

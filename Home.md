@@ -9,6 +9,8 @@ Dixie is the result of my final degree project, an online graph-oriented particl
 **Fell the interoperability!** &rarr; Use the API to import the work done to your environment. [Learn more here :books:](https://github.com/Pagunasa/tfg-gmj/wiki/Dixie-API)  
 **ThreeDixie** &rarr; The official support for Three.js allows a cleanly and easily way to import your particles. [Learn more here :books:](https://github.com/Pagunasa/tfg-gmj/wiki/ThreeDixie) 
 
+[If you have questions about the nodes come here :books:](https://github.com/Pagunasa/tfg-gmj/wiki/The-nodes)
+
 ## Why you should use Dixie?
 
 :stars::stars::stars: Because it's free, open-source, highly interoperable and fully customizable!  :stars::stars::stars:

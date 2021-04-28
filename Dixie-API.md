@@ -6,6 +6,12 @@ The API gives you a fully customizable way to import the work done in the editor
 * [Implementation](#implementation)
 * [Functions you have to implement](#to_imp_functions)
 * [Important functions](#imp_functions)
+    * [createParticleMesh](#create_paticle_mesh)
+    * [loadTexture]()
+    * [loadMesh]()
+    * [getBufferData]()
+    * [uploadBuffers]()
+    * [orderSystems]()
 
 ## <a name="instalation">Instalation</a>
 
@@ -91,3 +97,27 @@ dixie.update(dt, eye, getBufferData, uploadBuffers, orderSystems);
 * orderSystems is a function that will receive the correct order to render the particles. [Know more about this function here :books:]() 
 
 ## <a name="to_imp_functions">Functions you have to implement</a>
+
+### <a name="create_paticle_mesh">createParticleMesh</a>
+
+The function has the work to create a mesh for the particles with all the needed buffers, his definition has to be:
+
+``` javascript
+createParticleMesh( buffers, src_bfact, dst_bfact, set_id, t_modal );
+```
+
+Where his inputs are:
+
+* buffers &rarr; A list of objects that contains all the data about the buffers. Every object has the following fields:
+    * name &rarr; The name of the vertex.
+    * inShader &rarr; What is the expected name in the default shaders.
+    * size &rarr; The size of the buffer.
+    * type &rarr; The expected type of the buffer data.
+    * data &rarr; The buffer's data.
+* src_bfact &rarr; The source blending factor.
+* dst_bfact &rarr; The destination blending factor.
+* set_id &rarr; Every emitter must have an associated id, you have to call this function and pass the id.
+* t_modal &rarr; The modal of the particle mesh.
+
+It's expected to be returning the created mesh.
+

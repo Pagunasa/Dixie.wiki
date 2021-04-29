@@ -35,7 +35,7 @@ And inside your main use the import clause:
 //Importing three.js
 import * as THREE from 'https://threejs.org/build/three.module.js';
 //importing threeDixie
-import { ThreeDixie } from "ThreeDixie.js"
+import { ThreeDixie } from "https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/ThreeDixie.js"
 ```
 
 <br/>

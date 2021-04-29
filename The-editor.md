@@ -4,9 +4,12 @@ On this page, I'm going to explain how the editor works. The covered topics will
 * [Interface](#interface)
 * [Graph canvas controls](#gc_controls)
 * [Camera controls](#c_controls)
+* [Your first graph](#f_graph)
 * [Loading, saving and exporting](#take_away)
 
-### <a name="system">¿What is a graph-based system?</a>
+<br/>
+
+## <a name="system">¿What is a graph-based system?</a>
 
 In a grab-based system, all the logic of the application works around a graph. Who is composed of a set of nodes, 
 a node is a piece of code that receives some kind of input and generates an output.
@@ -14,7 +17,9 @@ a node is a piece of code that receives some kind of input and generates an outp
 ![Node representation](https://ep01.epimg.net/verne/imagenes/2019/05/17/articulo/1558087739_432602_1558090295_noticia_normal.jpg)  
 _Diagram of how a node works._
 
-### <a name="interface">Interface</a>
+<br/>
+
+## <a name="interface">Interface</a>
 
 The interface is divided into three principal parts:  
 
@@ -25,7 +30,9 @@ _Dixie interface._
 2. Graph canvas: positioned on the left side of the interface, you can use it to add, delete, and edit the graph's nodes.
 3. WebGL canvas: positioned on the right side of the interface, this canvas allows you to see in real-time the particle changes and you can find the buttons for editing the background and the visibility and colour of the grid and the particle line projection.
 
-### <a name="gc_controls">Graph canvas controls</a>
+<br/>
+
+## <a name="gc_controls">Graph canvas controls</a>
 
 You can move around the canvas doing a left-click and dragging, for zoom-in and zoom-out you can use the mouse wheel and to you can add, delete and edit the graph's nodes you have the following options.
 
@@ -56,7 +63,9 @@ _Editing a node by right-clicking._
 ![Edit by double-click](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
 _Editting a node using the information window._
 
-### <a name="c_controls">Camera controls</a>
+<br/>
+
+## <a name="c_controls">Camera controls</a>
 
 In order to apply displacements of the camera you can use the following keys of the keyboard:
 * <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> &rarr; To move the camera around.
@@ -64,7 +73,13 @@ In order to apply displacements of the camera you can use the following keys of 
 * The mousewheel to zoom-in and zoom-out.
 * Left, right or middle click and dragging to rotate the camera.
 
-### <a name="take_away">Loading, saving and exporting</a>
+<br/>
+
+## <a name="f_graph">Your first graph</a>
+
+<br/>
+
+## <a name="take_away">Loading, saving and exporting</a>
 
 In order to load a work first to all, you have to save it. When you click the export button two options are displayed:  
 ![Export options](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  

@@ -50,6 +50,12 @@ This node allows you to create a constant number.
 | -- | -- | -- |
 | Number | Float | The value of the number. |
 
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Number | Use this widget will modify the number property. |
+
+
 ### <a name="r_number">Random Number</a>
 This node allows you to create a random number. The random number will be changed every frame.
 
@@ -89,6 +95,17 @@ This node allows you to load a default texture for the particles of a system or 
 | -- | -- | -- |
 | Texture | Texture | The texture object. |
 
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Select texture | On click this button a modal will be displayed for select the texture.  |
+| Sub textures | This widget will modify the subtextures property. |
+| Textures in x | This widget will modify the textures_x property. |
+| Textures in y | This widget will modify the textures_y property. |
+| Animated texture | This widget will modify the animated property. |
+| Animation loop | This widget will modify the anim_loop property. |
+| Animation time | This widget will modify the anim_duration property. |
+
 ### <a name="l_mesh">Load Mesh</a>
 This node allows you to load a default mesh or load from the internet using an URL. In that case, you will have to save it because the next time you load the graph, you will need it.
 
@@ -115,6 +132,12 @@ This node allows you to load a default mesh or load from the internet using an U
 | -- | -- | -- |
 | Mesh | Mesh | The mesh object. |
 
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Select mesh | On click this button a modal will be displayed for select the mesh.  |
+| Show mesh | This widget will modify the visibility property. |
+
 ### <a name="equation">Equation</a>
 This node allows you to create an equation adding points when you click on the black canvas and move them by dragging it. The equation can be used for the modify property node instead of the linear one. A point on the top equals the value to achieve and, on the bottom, the original one.
 
@@ -127,6 +150,7 @@ This node allows you to create an equation adding points when you click on the b
 | Name | Type | Description |
 | -- | -- | -- |
 | Equation | Equation | The equation object. |
+
 
 ### <a name="vector_2">Vector 2</a>
 This node allows you to create a vector of two components.
@@ -207,6 +231,14 @@ This node allows you to create an RGBA color.
 | -- | -- | -- |
 | Color | Color | The color object. |
 
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Red | This widget will modify the red component of the color.  |
+| Green | This widget will modify the green component of the color.  |
+| Blue | This widget will modify the blue component of the color.  |
+| Alpha | This widget will modify the alpha component of the color.  |
+
 <br/>
 
 ## <a name="spawn">Spawn</a>
@@ -242,6 +274,15 @@ This node allows defining some default values for the particle system.
 | Name | Type | Description |
 | -- | -- | -- |
 | Emitter | Emitter | The emitter object. |
+
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Show origin | This widget will modify the show_origin property.  |
+| Spawn Mode | This widget will modify the spawn_mode property.  |
+| Source blending factor | This widget will modify the src_bfact property.  |
+| Destination blending factor| This widget will modify the dst_bfact property.  |
+| Origin | This widget will modify the origin property.  |
 
 ### <a name="sub_emitter">Sub Emitter</a>
 This node allows defining a customizable sub emitter given a system and a condition. The particles will spawn when the condition is meted, by default is when a particle dies.
@@ -366,6 +407,11 @@ This node creates a circular force that affects the particles of a given system 
 | -- | -- | -- |
 | Particle system | ParticleSystem | The particle system object. |
 
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Show vortex | This widget will enable/disable the visibility of the vortex.  |
+
 ### <a name="magnet_point">Magnet Point</a>
 This node defines a point that creates a force repelling or attracting the particles of a given system depending on how far they are from their origin. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
 
@@ -391,6 +437,11 @@ This node defines a point that creates a force repelling or attracting the parti
 | Name | Type | Description |
 | -- | -- | -- |
 | Particle system | ParticleSystem | The particle system object. |
+
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Show magnet point | This widget will enable/disable the visibility of the magnet point.  |
 
 <br/>
 
@@ -425,6 +476,13 @@ Speed, Life time and Size will never be present simultaneously, it will depend o
 | -- | -- | -- |
 | Condition | Condition | The condition object. |
 
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Property | This widget will modify the system_property property.  |
+| Condition | This widget will modify the condition property.  |
+| One time condition | This widget will modify the is_one_time property.  |
+
 ### <a name="m_conditions">Merge Conditions</a>
 This node allows merging two conditions and checks what particles met the new condition.
 
@@ -443,6 +501,11 @@ This node allows merging two conditions and checks what particles met the new co
 | Name | Type | Description |
 | -- | -- | -- |
 | Condition | Condition | The condition object. |
+
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Merge mode | This widget will modify the merge_mode property.  |
 
 <br/>
 
@@ -481,3 +544,12 @@ New speed, New size, New color and New life time will never be present simultane
 | Name | Type | Description |
 | -- | -- | -- |
 | Particle system | ParticleSystem | The particle system object. |
+
+**Widgets**
+| Name | Description |
+| -- | -- | -- |
+| Property | This widget will modify the changed_properties property. |
+| Application Mode | This widget will modify the application_mode property. |
+| Modification Mode | This widget will modify the modification_mode property. |
+| Starts at | This widget will modify the user_defined_start property. |
+| Duration | This widget will modify the user_defined_seconds property. |

@@ -52,7 +52,7 @@ This node allows you to create a constant number.
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Number | Use this widget will modify the number property. |
 
 
@@ -97,7 +97,7 @@ This node allows you to load a default texture for the particles of a system or 
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Select texture | On click this button a modal will be displayed for select the texture.  |
 | Sub textures | This widget will modify the subtextures property. |
 | Textures in x | This widget will modify the textures_x property. |
@@ -134,7 +134,7 @@ This node allows you to load a default mesh or load from the internet using an U
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- | 
 | Select mesh | On click this button a modal will be displayed for select the mesh.  |
 | Show mesh | This widget will modify the visibility property. |
 
@@ -233,7 +233,7 @@ This node allows you to create an RGBA color.
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Red | This widget will modify the red component of the color.  |
 | Green | This widget will modify the green component of the color.  |
 | Blue | This widget will modify the blue component of the color.  |
@@ -277,7 +277,7 @@ This node allows defining some default values for the particle system.
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Show origin | This widget will modify the show_origin property.  |
 | Spawn Mode | This widget will modify the spawn_mode property.  |
 | Source blending factor | This widget will modify the src_bfact property.  |
@@ -409,7 +409,7 @@ This node creates a circular force that affects the particles of a given system 
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Show vortex | This widget will enable/disable the visibility of the vortex.  |
 
 ### <a name="magnet_point">Magnet Point</a>
@@ -440,7 +440,7 @@ This node defines a point that creates a force repelling or attracting the parti
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Show magnet point | This widget will enable/disable the visibility of the magnet point.  |
 
 <br/>
@@ -478,7 +478,7 @@ Speed, Life time and Size will never be present simultaneously, it will depend o
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Property | This widget will modify the system_property property.  |
 | Condition | This widget will modify the condition property.  |
 | One time condition | This widget will modify the is_one_time property.  |
@@ -504,7 +504,7 @@ This node allows merging two conditions and checks what particles met the new co
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Merge mode | This widget will modify the merge_mode property.  |
 
 <br/>
@@ -547,7 +547,7 @@ New speed, New size, New color and New life time will never be present simultane
 
 **Widgets**
 | Name | Description |
-| -- | -- | -- |
+| -- | -- |
 | Property | This widget will modify the changed_properties property. |
 | Application Mode | This widget will modify the application_mode property. |
 | Modification Mode | This widget will modify the modification_mode property. |

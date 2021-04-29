@@ -4,6 +4,9 @@ On this page, I'm going to explain how the editor works. The covered topics will
 * [Interface](#interface)
 * [Graph canvas controls](#gc_controls)
 * [Camera controls](#c_controls)
+* [Nodes](#nodes)
+    * [Interface](#n_interface)
+    * [How to connect nodes](#nodes_connect)
 * [Your first emitter](#f_graph)
 * [Loading, saving and exporting](#take_away)
 
@@ -23,7 +26,7 @@ _Diagram of how a node works._
 
 The interface is divided into three principal parts:  
 
-![Node representation](https://ep01.epimg.net/verne/imagenes/2019/05/17/articulo/1558087739_432602_1558090295_noticia_normal.jpg)  
+![Dixie Interface](https://ep01.epimg.net/verne/imagenes/2019/05/17/articulo/1558087739_432602_1558090295_noticia_normal.jpg)  
 _Dixie interface._
 
 1. Navbar: positioned on the top of the interface, here you can find the buttons for load and save the work, for play, reset and stop the particle simulation and the display of the demos and help.
@@ -34,7 +37,7 @@ _Dixie interface._
 
 ## <a name="gc_controls">Graph canvas controls</a>
 
-You can move around the canvas doing a left-click and dragging, for zoom-in and zoom-out you can use the mouse wheel and to you can add, delete and edit the graph's nodes you have the following options.
+You can move around the canvas doing a left-click and dragging, for zoom-in and zoom-out you can use the mouse wheel and you can add, delete and edit the graph's nodes you have the following options.
 
 To add a node you can:
 * Do a right-click on the canvas and then left-click on add node.    
@@ -75,17 +78,43 @@ In order to apply displacements of the camera you can use the following keys of 
 
 <br/>
 
-## <a name="f_graph">Your first emitter</a>
+## <a name="nodes">Nodes</a>
+
+### <a name="n_interface">Nodes interface</a>
+![Node Interface](https://ep01.epimg.net/verne/imagenes/2019/05/17/articulo/1558087739_432602_1558090295_noticia_normal.jpg)  
+_Node interface._
+
+The nodes interface is divided into four parts:
+1. Title &rarr; Positioned on the top of the interface you can find the title of the node.
+2. Inputs &rarr; Positioned on the left of the interface you can find all the inputs of the node.
+3. Outputs &rarr; Positioned on the right of the interface you can find all the outputs of the node.
+4. Widgets &rarr; Positioned on the bottom of the interface you can find the widgets of the node.
+
+### <a name="nodes_connect">How to connect nodes</a>
+
+![Connecting nodes](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)  
+_A showcase of how to connect nodes._
+
+For connecting the nodes all you have to do is drag one of the outputs to a valid input, the possibilities will be highlighted.
+
+<br/>
+
+## <a name="f_graph">Your first graph</a>
+
+![Creating your first graph](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)  
+_A showcase of how to create your first graph._
+
+To make a particle system, the first node that you have to add is an emitter node, then connect this node into a init node if you want that the particles have custom properties then you have to add a particle data node and connect it to the init node.
 
 <br/>
 
 ## <a name="take_away">Loading, saving and exporting</a>
 
-In order to load a work first to all, you have to save it. When you click the export button two options are displayed:  
+To load a work first to all, you have to save it. When you click the export button two options are displayed:  
 ![Export options](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
 _Export options._  
 
 * Save to DX file  &rarr; will save the graph for use later in the editor.
 * Export for external usage &rarr; will download the textures, meshes, and will generate two files one for the and the other for the editor.
 
-In order to load a graph, you have to click on the load button and search the DX file.
+To load a graph, you have to click on the load button and search the DX file.

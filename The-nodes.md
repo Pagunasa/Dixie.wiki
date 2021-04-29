@@ -306,6 +306,8 @@ This node allows defining a customizable sub emitter given a system and a condit
 | -- | -- | -- |
 | Emitter | Emitter |  The emitter object. |
 
+<br/>
+
 ## <a name="init">Init</a>
 This class covers all the nodes for set the initial values to the particles.
 

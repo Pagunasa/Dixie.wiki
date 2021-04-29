@@ -4,6 +4,15 @@ The official support for Three.js allows a cleanly and easily way to import your
 * [Instalation](#instalation)
 * [Implementation](#implementation)
 * [Important functions](#imp_func)
+    * [move](#move)
+    * [resetMove](#reset_move)
+    * [rotateX](#rotate_x)
+    * [rotateY](#rotate_y)
+    * [rotateZ](#rotate_z)
+    * [scaleXYZ](#scale)
+    * [resetTransforms](#reset_transforms)
+
+<br/>
 
 ## <a name="instalation">Instalation</a>
 You have to add to your three.js environment two files dixieAPI.js and threeDixie.js, you can find dixieApi.js [here](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/dixieApi.js) and threeDixie.js [here](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/ThreeDixie.js).
@@ -29,15 +38,17 @@ import * as THREE from 'https://threejs.org/build/three.module.js';
 import { ThreeDixie } from "ThreeDixie.js"
 ```
 
+<br/>
+
 ## <a name="implementation">Implementation</a>
 The implementation is very straightforward, with only four lines you'll be able to start rendering your particles.
 
 Inside your init function you have to create a ThreeDixie object, pass the scene and then use this object to load the graph:
 
-´´´javascript
+```javascript
 let threeDixie = new ThreeDixie( scene );
-threeDixie.load( graph_url, graph_directory, graph_name, position )
-´´´
+threeDixie.load( graph_url, graph_directory, graph_name, position );
+```
 
 Inside the threeDixie load function you have to pass:
 * graph_url &rarr; Where the JSON file is saved.
@@ -47,9 +58,9 @@ Inside the threeDixie load function you have to pass:
 
 It's important to disable the three.js option that automatically sorts the objects, so when you create your renderer you must do this:
 
-´´´javascript
+```javascript
 renderer.sortObjects = false;
-´´´
+```
 
 And the last line you have to write is inside the renderer animation:
 
@@ -60,7 +71,7 @@ Where his inputs are:
 * dt &rarr; The time passed, in ms, until the last frame.
 * camera &rarr; The camera that you're using.
 
-If you don't know how to get the dt, I recommend you to use THREE.Clock(). In your init you create it:
+If you don't know how to compute the dt, I recommend you to use THREE.Clock(). In your init you create it:
 
 ```javascript
 //Initialize and start the clock
@@ -68,7 +79,79 @@ clock = new THREE.Clock();
 clock.start();
 ```
 
-And inside animation, when you call the update function you can directly put clock.getDelta().
+And inside animation, when the update function is called you can directly put clock.getDelta().
+```javascript
+threeDixie.update( clock.getDelta(), camera );
+```
 
+* [**:stars: Demo available here :stars:**]()
+* [**:stars: My main.js available here :stars:**]()
+
+<br/>
 
 ## <a name="imp_func">Important functions</a>
+
+In this part, you will find some important functions that you maybe need:
+
+### <a name="move">move</a>
+
+```javascript
+move( pos, graph_name );
+```
+
+This function allows you to move the loaded graphs, his inputs are:
+* pos &rarr; The displacement that will be applied to the system, its expected an array of size 3.
+* graph_name &rarr; The name of the graph, if empty will be applied to all graphs.
+
+### <a name="reset_move">resetMove</a>
+
+```javascript
+resetMove( graph_name );
+```
+This function allows you to reset the move of the loaded graphs, his inputs are:
+* graph_name &rarr; The name of the graph, if empty the reset will be applied to all graphs.
+
+### <a name="rotate_x">rotateX</a>
+
+```javascript
+rotateX( rad, graph_name );
+```
+This function allows you to apply a rotation in the X-axis of the loaded graphs, his inputs are:
+* rad &rarr; The angle, in radians, of the rotation.
+* graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
+
+### <a name="rotate_y">rotateY</a>
+
+```javascript
+rotateY( rad, graph_name );
+```
+This function allows you to apply a rotation in the Y-axis of the loaded graphs, his inputs are:
+* rad &rarr; The angle, in radians, of the rotation.
+* graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
+
+### <a name="rotate_z">rotateZ</a>
+
+```javascript
+rotateZ( rad, graph_name );
+```
+This function allows you to apply a rotation in the Z-axis of the loaded graphs, his inputs are:
+* rad &rarr; The angle, in radians, of the rotation.
+* graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
+
+### <a name="scale">scaleXYZ</a>
+
+```javascript
+scaleXYZ( scale, graph_name );
+```
+This function allows you to apply a scale in the XYZ-axis of the loaded graphs, his inputs are:
+* scale &rarr; The scale, is expected an array of length 3.
+* graph_name &rarr; The name of the graph, if empty the scale will be applied to all graphs.
+
+### <a name="reset_transforms">resetTransforms</a>
+
+```javascript
+resetTransforms( graph_name );
+```
+This function allows you to reset all the transformations applied to the loaded graphs, his inputs are:
+* graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
+

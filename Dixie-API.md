@@ -22,6 +22,8 @@ The API gives you a fully customizable way to import the work done in the editor
     * [updateScale](#update_scale)
     * [updateScaleRotation](#update_scale_rotation)
 
+<br/>
+
 ## <a name="instalation">Instalation</a>
 
 You only have to include in your HTML the file dixieApi.js, which can be found [here](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/dixieApi.js). It doesn't require any other file to work, just your environment!
@@ -29,6 +31,7 @@ You only have to include in your HTML the file dixieApi.js, which can be found [
 ``` javascript
 <script type="text/javascript" src="https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/dixieApi.js"></script>
 ```
+<br/>  
 
 ## <a name="dixie_globals">DixieGlobals</a>
 This variable can be called after including the API, inside this variable you can find the default definitions of the vertex shader and two definitions for the fragments shaders, one for particles with texture and the other one for particles without.
@@ -52,6 +55,8 @@ Anyway, feel free to implement your own shaders, the only thing you have to know
 * vec4 colors &rarr; In this buffer, the color of the particles is saved.
 * vec2 size &rarr; In this buffer, the size of the particles is saved.
 * float visible &rarr; In this buffer, the visibility of the particles is saved, if is equals 0.0 then the particle is not visible.
+
+<br/> 
 
 ## <a name="implementation">Implementation</a>
 The only thing that you have to do is implement some very easy functions, that will be used as callbacks by the API in order to update and get information from your environment.
@@ -106,6 +111,8 @@ dixie.update(dt, eye, getBufferData, uploadBuffers, orderSystems);
 * getBufferData &rarr; Is a function that has to return the data from the mesh buffer. [Know more about this function here :books:](#get_buffer_data)
 * uploadBuffers &rarr; Is a function that has to update the buffer data from the particles. [Know more about this function here :books:](#upload_buffers)
 * orderSystems is a function that will receive the correct order to render the particles. [Know more about this function here :books:](#order_systems) 
+
+<br/>
 
 ## <a name="to_imp_functions">Functions you have to implement</a>
 
@@ -230,6 +237,8 @@ Where his input is:
     * distance &rarr; The distance from the emitter to the camera.
 
 **NOTE:** If your environment automatically orders the elements in a scene you must be carefully and disable this auto-order for the Dixie emitters and use this function instead.
+
+<br/>
 
 ## <a name="imp_functions">Important functions</a>
 

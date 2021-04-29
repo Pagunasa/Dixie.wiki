@@ -4,7 +4,7 @@ On this page, I'm going to explain how the editor works. The covered topics will
 * [Interface](#interface)
 * [Graph canvas controls](#gc_controls)
 * [Camera controls](#c_controls)
-* [Your first graph](#f_graph)
+* [Your first emitter](#f_graph)
 * [Loading, saving and exporting](#take_away)
 
 <br/>
@@ -75,7 +75,7 @@ In order to apply displacements of the camera you can use the following keys of 
 
 <br/>
 
-## <a name="f_graph">Your first graph</a>
+## <a name="f_graph">Your first emitter</a>
 
 <br/>
 

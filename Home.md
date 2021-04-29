@@ -11,9 +11,13 @@ Dixie is the result of my final degree project, an online graph-oriented particl
 
 [If you have questions about the nodes come here :books:](https://github.com/Pagunasa/tfg-gmj/wiki/The-nodes)
 
+<br/>
+
 ## Why you should use Dixie?
 
 :stars::stars::stars: Because it's free, open-source, highly interoperable and fully customizable!  :stars::stars::stars:
+
+<br/>
 
 ## Functionalities
 With Dixie you're able to:
@@ -32,7 +36,9 @@ With Dixie you're able to:
 	 * Magnet point
 	 * Vortex
 
-If you want to know more about how the nodes work, click [here :books:]() 
+[Learn more about how the nodes work here :books:]() 
+
+<br/>
 
 ## Other libraries used
 * [JsColor.js](https://jscolor.com/)
@@ -46,6 +52,8 @@ If you want to know more about how the nodes work, click [here :books:]()
 **Special mentions**
 * [Alerts](https://codepen.io/codysechelski/pen/dYVwjb)
 * [Matrix invert](http://blog.acipo.com/matrix-inversion-in-javascript/)
+
+<br/>
 
 ## Examples 
 | A Fire | Sub emitters explosions |

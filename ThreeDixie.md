@@ -50,7 +50,7 @@ let threeDixie = new ThreeDixie( scene );
 threeDixie.load( graph_url, graph_directory, graph_name, position );
 ```
 
-Inside the threeDixie load function you have to pass:
+The threeDixie load function have the following inputs:
 * graph_url &rarr; Where the JSON file is saved.
 * graph_directory &rarr; Where is the main folder where the mesh and atlas folder is saved.
 * graph_name &rarr; With which name you want to save the graph, if empty a default name will be set.

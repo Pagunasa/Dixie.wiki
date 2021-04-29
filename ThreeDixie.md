@@ -84,8 +84,8 @@ And inside animation, when the update function is called you can directly put cl
 threeDixie.update( clock.getDelta(), camera );
 ```
 
-* [**:stars: Demo available here :stars:**]()
-* [**:stars: My main.js available here :stars:**]()
+* [**:stars: See the demo :stars:**]()
+* [**:stars: My fully main.js implementation is available here :stars:**]()
 
 <br/>
 

@@ -58,6 +58,6 @@ With Dixie you're able to:
 ## Examples 
 | A Fire | Sub emitters explosions |
 |--|--|
-| ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif) | ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif) |
+| ![Alt Text](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/Home/gif/fireg.gif) | ![Alt Text](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/Home/gif/explosions.gif) |
 
 #### All the demos are available in the editor, if you want to give it a try just click [here!!](https://pagunasa.github.io/tfg-gmj/)

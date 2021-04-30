@@ -26,8 +26,9 @@ _Diagram of how a node works._
 
 The interface is divided into three principal parts:  
 
-![Dixie Interface](https://ep01.epimg.net/verne/imagenes/2019/05/17/articulo/1558087739_432602_1558090295_noticia_normal.jpg)  
-_Dixie interface._
+<img src="https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/editor_interface.png" alt="Dixie Interface" width="950"/>  
+
+_Dixie interface._  
 
 1. Navbar: positioned on the top of the interface, here you can find the buttons for load and save the work, for play, reset and stop the particle simulation and the display of the demos and help.
 2. Graph canvas: positioned on the left side of the interface, you can use it to add, delete, and edit the graph's nodes.
@@ -40,30 +41,36 @@ _Dixie interface._
 You can move around the canvas doing a left-click and dragging, for zoom-in and zoom-out you can use the mouse wheel and you can add, delete and edit the graph's nodes you have the following options.
 
 To add a node you can:
-* Do a right-click on the canvas and then left-click on add node.    
-![Add by right-click](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
+* Do a right-click on the canvas and then left-click on add node. 
+   
+![Add by right-click](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/rc_add_node.png)  
 _Adding a node by right-clicking._
 
-* Do a double left-click and use the search bar to find the node.    
-![Add by double-click](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
+* Do a double left-click and use the search bar to find the node. 
+   
+![Add by double-click](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/dlc_add_node.png)  
 _Adding a node by double left-clicking._
 
 To delete a node you can:
 * Do a right-click on the node and then left-click on remove.    
-![Delete by right-click](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
+
+![Delete by right-click](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/delete_node.png)  
 _Deleting a node by right-clicking._
 
 * Do a double left-click on the node, this will displace an information window and then do a left-click on delete.    
-![Delete by double-click](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
+
+![Delete by double-click](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/delete_node_panel.png)  
 _Deleting a node using the information window._
 
 To edit a node you can:
-* Do a right-click on the node and then left-click on properties.    
-![Edit by right-click](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
+* Do a right-click on the node and then left-click on properties.
+    
+![Edit by right-click](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/edit_node_prop.png)  
 _Editing a node by right-clicking._
 
-* Do a double left-click on the node, this will displace an information window, this window contains all the properties of the node.    
-![Edit by double-click](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
+* Do a double left-click on the node, this will displace an information window, this window contains all the properties of the node. 
+   
+![Edit by double-click](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/edit_node_panel.png)  
 _Editting a node using the information window._
 
 <br/>
@@ -81,7 +88,8 @@ In order to apply displacements of the camera you can use the following keys of 
 ## <a name="nodes">Nodes</a>
 
 ### <a name="n_interface">Nodes interface</a>
-![Node Interface](https://ep01.epimg.net/verne/imagenes/2019/05/17/articulo/1558087739_432602_1558090295_noticia_normal.jpg)  
+
+![Node Interface](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/node_interface.png)  
 _Node interface._
 
 The nodes interface is divided into four parts:
@@ -92,7 +100,7 @@ The nodes interface is divided into four parts:
 
 ### <a name="nodes_connect">How to connect nodes</a>
 
-![Connecting nodes](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)  
+![Connecting nodes](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/gif/connectNodes.gif)  
 _A showcase of how to connect nodes._
 
 For connecting the nodes all you have to do is drag one of the outputs to a valid input, the possibilities will be highlighted.
@@ -110,8 +118,9 @@ To make a particle system, the first node that you have to add is an emitter nod
 
 ## <a name="take_away">Loading, saving and exporting</a>
 
-To load a work first to all, you have to save it. When you click the export button two options are displayed:  
-![Export options](https://i.pinimg.com/originals/5a/34/21/5a3421aa553742ef9e6f7d3252b966be.png)  
+To load a work first to all, you have to save it. When you click the export button two options are displayed: 
+ 
+![Export options](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/export_options.png)  
 _Export options._  
 
 * Save to DX file  &rarr; will save the graph for use later in the editor.

@@ -364,7 +364,7 @@ Inside this class, they are all the implemented external forces that can be appl
 ### <a name="gravity">Gravity</a>
 This node creates a global force that affects all the particles of a given system. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
 
-![Gravity showcase](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20nodes/gif/gravityNode.gif)
+<img src="https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20nodes/gif/gravityNode.gif" alt="Gravity showcase" width="750"/>  
 _Gravity showcase._
 
 **Inputs**

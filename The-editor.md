@@ -17,7 +17,7 @@ On this page, I'm going to explain how the editor works. The covered topics will
 In a grab-based system, all the logic of the application works around a graph. Who is composed of a set of nodes, 
 a node is a piece of code that receives some kind of input and generates an output.
 
-![Node representation](https://ep01.epimg.net/verne/imagenes/2019/05/17/articulo/1558087739_432602_1558090295_noticia_normal.jpg)  
+![Node representation](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/wiki_media/The%20editor/images/node_diagram.png)  
 _Diagram of how a node works._
 
 <br/>

@@ -109,7 +109,7 @@ For connecting the nodes all you have to do is drag one of the outputs to a vali
 
 ## <a name="f_graph">Your first graph</a>
 
-![Creating your first graph](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)  
+![Creating your first graph](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20editor/gif/GifGraph.gif)  
 _A showcase of how to create your first graph._
 
 To make a particle system, the first node that you have to add is an emitter node, then connect this node into a init node if you want that the particles have custom properties then you have to add a particle data node and connect it to the init node.

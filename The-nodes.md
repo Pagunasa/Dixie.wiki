@@ -364,6 +364,9 @@ Inside this class, they are all the implemented external forces that can be appl
 ### <a name="gravity">Gravity</a>
 This node creates a global force that affects all the particles of a given system. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
 
+![Gravity showcase](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20nodes/gif/gravityNode.gif)
+_Gravity showcase._
+
 **Inputs**
 | Name | Type | Description |
 | -- | -- | -- |
@@ -385,6 +388,9 @@ This node creates a global force that affects all the particles of a given syste
 
 ### <a name="vortex">Vortex</a>
 This node creates a circular force that affects the particles of a given system depending on how far they are from the origin of the vortex. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
+
+![Vortex showcase](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20nodes/gif/vortexNode.gif)
+_Vortex showcase._
 
 **Inputs**
 | Name | Type | Description |
@@ -416,6 +422,9 @@ This node creates a circular force that affects the particles of a given system 
 
 ### <a name="magnet_point">Magnet Point</a>
 This node defines a point that creates a force repelling or attracting the particles of a given system depending on how far they are from their origin. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
+
+![Magnet point showcase](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20nodes/gif/magnetNode.gif)
+_Magnet point showcase._
 
 **Inputs**
 | Name | Type | Description |

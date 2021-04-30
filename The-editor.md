@@ -65,12 +65,12 @@ _Deleting a node using the information window._
 To edit a node you can:
 * Do a right-click on the node and then left-click on properties.
     
-![Edit by right-click](https://github.com/Pagunasa/tfg-gmj/wiki_media/tree/master/The%20editor/images/edit_node_prop.png)  
+![Edit by right-click](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20editor/images/edit_node_prop.png)  
 _Editing a node by right-clicking._
 
 * Do a double left-click on the node, this will displace an information window, this window contains all the properties of the node. 
    
-![Edit by double-click](https://github.com/Pagunasa/tfg-gmj/wiki_media/tree/master/The%20editor/images/edit_node_panel.png)  
+![Edit by double-click](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20editor/images/edit_node_panel.png)  
 _Editting a node using the information window._
 
 <br/>

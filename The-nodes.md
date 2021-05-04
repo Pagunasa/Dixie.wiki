@@ -1,5 +1,5 @@
 
-On this page, I'm going to explain all the implemented nodes. In total there are a set of six principal classes.
+On this page, I'm going to explain all the implemented nodes. In total, there are a set of six principal classes.
 
 **NOTE:** If you have doubts while working you can just make a double left-click on the node and all his information will be displayed. To see information about his properties just hover it and a panel with a description will be showed.
 
@@ -98,7 +98,7 @@ This node allows you to load a default texture for the particles of a system or 
 **Widgets**
 | Name | Description |
 | -- | -- |
-| Select texture | On click this button a modal will be displayed for select the texture.  |
+| Select texture | On click this button a modal will be displayed to select the texture.  |
 | Sub textures | This widget will modify the subtextures property. |
 | Textures in x | This widget will modify the textures_x property. |
 | Textures in y | This widget will modify the textures_y property. |
@@ -135,7 +135,7 @@ This node allows you to load a default mesh or load from the internet using an U
 **Widgets**
 | Name | Description |
 | -- | -- | 
-| Select mesh | On click this button a modal will be displayed for select the mesh.  |
+| Select mesh | On click this button a modal will be displayed to select the mesh.  |
 | Show mesh | This widget will modify the visibility property. |
 
 ### <a name="equation">Equation</a>
@@ -388,7 +388,7 @@ _Gravity showcase._
 | Particle system | ParticleSystem | The particle system object. |
 
 ### <a name="vortex">Vortex</a>
-This node creates a circular force that affects the particles of a given system depending on how far they are from the origin of the vortex. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
+This node creates a circular force that affects the particles of a given system depends on how far they are from the origin of the vortex. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
 
 <img src="https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20nodes/gif/vortexNode.gif" alt="Vortex showcase" width="350"/>  
 
@@ -423,7 +423,7 @@ _Vortex showcase._
 | Show vortex | This widget will enable/disable the visibility of the vortex.  |
 
 ### <a name="magnet_point">Magnet Point</a>
-This node defines a point that creates a force repelling or attracting the particles of a given system depending on how far they are from their origin. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
+This node defines a point that creates a force repelling or attracting the particles of a given system depends on how far they are from their origin. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
 
 <img src="https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20nodes/gif/magnetNode.gif" alt="Magnet point showcase" width="350"/>  
 
@@ -463,7 +463,7 @@ _Magnet point showcase._
 This class have nodes for manage the conditions.
 
 ### <a name="c_conditions">Create Condition</a>
-This node defines a condition and checks for every particle in the system if it's meted. It will only check for a sub emitter particles if the connection comes from a init node that initializes his particles.
+This node defines a condition and checks for every particle in the system if it's meted. It will only check for sub emitter particles if the connection comes from a init node that initializes his particles.
 
 **Inputs**
 | Name | Type | Description |

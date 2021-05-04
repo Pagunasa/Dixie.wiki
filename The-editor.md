@@ -38,7 +38,7 @@ _Dixie interface._
 
 ## <a name="gc_controls">Graph canvas controls</a>
 
-You can move around the canvas doing a left-click and dragging, for zoom-in and zoom-out you can use the mouse wheel and you can add, delete and edit the graph's nodes you have the following options.
+You can move around the canvas doing a left-click and dragging, for zoom in and zoom out you can use the mouse wheel and you can add, delete and edit the graph's nodes you have the following options.
 
 To add a node you can:
 * Do a right-click on the canvas and then left-click on add node. 
@@ -71,7 +71,7 @@ _Editing a node by right-clicking._
 * Do a double left-click on the node, this will displace an information window, this window contains all the properties of the node. 
    
 ![Edit by double-click](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20editor/images/edit_node_panel.png)  
-_Editting a node using the information window._
+_Editing a node using the information window._
 
 <br/>
 
@@ -80,8 +80,8 @@ _Editting a node using the information window._
 In order to apply displacements of the camera you can use the following keys of the keyboard:
 * <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> &rarr; To move the camera around.
 * <kbd>Q</kbd>, <kbd>E</kbd> &rarr; To move up and down the camera.
-* The mousewheel to zoom-in and zoom-out.
-* Left, right or middle click and dragging to rotate the camera.
+* The mouse wheel to zoom in and zoom out.
+* Left, right or middle-click and drag to rotate the camera.
 
 <br/>
 

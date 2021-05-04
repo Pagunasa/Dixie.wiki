@@ -70,7 +70,7 @@ let dixie = new Dixie();
 The next step will be to add a new particle system to the Dixie object:
 
 ``` javascript
-dixie.add(system_name, system_json, createParticleMesh, loadTexture, loadMesh, system_directory)
+dixie.add(system_name, system_json, createParticleMesh, loadTexture, loadMesh, system_directory);
 ```
 
 * system_name &rarr; is with what name you want to save the loaded particle system
@@ -92,7 +92,7 @@ When all of these steps are done, you will have access to a renderInfo object wh
 In your render, you have to access this object in order to get the information:
 
 ``` javascript
-dixie.graphs[0].graph.systems[0].renderInfo.
+dixie.graphs[0].graph.systems[0].renderInfo;
 ```
 And apply your framework render pipeline.
 

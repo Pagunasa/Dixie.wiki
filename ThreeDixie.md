@@ -84,8 +84,8 @@ And inside animation, when the update function is called you can directly put cl
 threeDixie.update( clock.getDelta(), camera );
 ```
 
-* [**:stars: See the demo :stars:**]()
-* [**:stars: My fully main.js implementation is available here :stars:**]()
+* [**:stars: See the demo :stars:**](https://pagunasa.github.io/tfg-gmj/api/ThreeDixie%20Implementation/index)
+* [**:stars: My fully main.js implementation is available here :stars:**](https://github.com/Pagunasa/tfg-gmj/blob/master/api/ThreeDixie%20Implementation/main.js)
 
 <br/>
 

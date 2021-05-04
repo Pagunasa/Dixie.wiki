@@ -1,5 +1,5 @@
 ## About Dixie
-* [:house: Wellcome to Dixie](https://github.com/Pagunasa/tfg-gmj)
+* [:house: Welcome to Dixie](https://github.com/Pagunasa/tfg-gmj)
 
 ## How to use
 * [The Nodes](https://github.com/Pagunasa/tfg-gmj/wiki/The-nodes)

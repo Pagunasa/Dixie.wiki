@@ -34,7 +34,7 @@ You only have to include in your HTML the file dixieApi.js, which can be found [
 <br/>  
 
 ## <a name="dixie_globals">DixieGlobals</a>
-This variable can be called after including the API, inside this variable you can find the default definitions of the vertex shader and two definitions for the fragments shaders, one for particles with texture and the other one for particles without.
+This variable can be called after including the API. Inside this variable, you can find the default definitions of the vertex shader and two definitions for the fragments shaders, one for particles with texture and the other one for particles without it.
 
 ``` javascript
 DixieGlobals.vs_particles; //The default vertex shader
@@ -48,13 +48,13 @@ The shaders will always expect the following uniforms:
 * vec3 u_up &rarr; The up vector of the camera.
 * vec3 u_right &rarr; The right vector of the camera.
 
-Anyway, feel free to implement your own shaders, the only thing you have to know is that you have to take into account some buffers:
+Anyway, feel free to implement your shaders, the only thing you have to know is that you have to take into account some buffers:
 * vec3 vertices &rarr; In this buffer, the centre of the particles is saved.
 * vec2 coords &rarr; In this buffer, the texture coordinates of the particles is saved.
 * vec2 icoord &rarr; In this buffer, the default texture coordinates are saved. (They are needed for applying the billboarding if you want to know more [click here :books:](http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/billboards/))
 * vec4 colors &rarr; In this buffer, the color of the particles is saved.
 * vec2 size &rarr; In this buffer, the size of the particles is saved.
-* float visible &rarr; In this buffer, the visibility of the particles is saved, if is equals 0.0 then the particle is not visible.
+* float visible &rarr; In this buffer, the visibility of the particles is saved, if is equals to 0.0 then the particle is not visible.
 
 <br/> 
 
@@ -96,7 +96,7 @@ dixie.graphs[0].graph.systems[0].renderInfo.
 ```
 And apply your framework render pipeline.
 
-**Important:** For rendering the emitters correctly you must disable the _depthTest_ and _depthWrite_. The emitters must be rendered after the other elements in the scene, but be careful with the transparent ones and take into account how far they are from the camera eye. You can find more information in the orderSystems function,  [know more about this function here :books:](#order_systems)
+**Important:** For rendering the emitters correctly you must disable the [_depthTest_](https://www.khronos.org/opengl/wiki/Depth_Test) and [_depthWrite_](https://www.khronos.org/opengl/wiki/Write_Mask#Depth_Mask). The emitters must be rendered after the other elements in the scene, but be careful with the transparent ones and take into account how far they are from the camera eye. You can find more information in the orderSystems function,  [know more about this function here :books:](#order_systems)
 
 But with all of this, the particles are not moving!! Let's go to the last step.
 
@@ -118,7 +118,7 @@ dixie.update(dt, eye, getBufferData, uploadBuffers, orderSystems);
 
 ### <a name="create_paticle_mesh">createParticleMesh</a>
 
-The function has the work to create a mesh for the particles with all the needed buffers, his definition has to be:
+The function has the work to create a mesh for the particles with all the needed buffers. Its definition has to be:
 
 ``` javascript
 createParticleMesh( buffers, src_bfact, dst_bfact, set_id, t_modal );
@@ -141,7 +141,7 @@ It's expected to be returning the created mesh, this mesh will be properly saved
 
 ### <a name="load_texture">loadTexture</a>
 
-The function has the work to load the atlas for the particles, his definition has to be:
+The function has the work to load the atlas for the particles. Its definition has to be:
 
 ``` javascript
 loadTexture( atlasURL, toSave, graph );
@@ -160,7 +160,7 @@ graph[toSave] = loaded_atlas;
 In order to save the loaded atlas.
 
 ### <a name="load_mesh">loadMesh</a>
-The function has the work to load the origin mesh for the particles, his definition has to be:
+The function has the work to load the origin mesh for the particles. Its definition has to be:
 
 ``` javascript
 loadMesh( meshURL, toSaveMesh, toSaveVertices, meshInGraph );
@@ -183,7 +183,7 @@ meshInGraph[toSaveVertices] = loaded_mesh.buffers.vertices;
 
 ### <a name="get_buffer_data">getBufferData</a> 
 
-The function has the work to return the buffers of the particle mesh, his definition has to be:
+The function has the work to return the buffers of the particle mesh. Its definition has to be:
 
 ``` javascript
 getBufferData( mesh );
@@ -209,7 +209,7 @@ return buffers;
 
 ### <a name="upload_buffers">uploadBuffers</a> 
 
-The function has the work to update the particle mesh with the new buffers, his definition has to be:
+The function has the work to update the particle mesh with the new buffers. Its definition has to be:
 
 ``` javascript
 uploadBuffers( mesh, buffers );
@@ -224,7 +224,7 @@ This function expects to update every buffer, except icoord because it never cha
 
 ### <a name="order_systems">orderSystems</a>
 
-The function has the work to help you to order the emitters in your scene, his definition has to be:
+The function has the work to help you to order the emitters in your scene. Its definition has to be:
 
 ``` javascript
 orderSystems( new_order );
@@ -250,7 +250,7 @@ In this part, you will find some important functions that you maybe need:
 move( pos, graph_name );
 ```
 
-This function allows you to move the loaded graphs, his inputs are:
+This function allows you to move the loaded graphs. Its inputs are:
 * pos &rarr; The displacement that will be applied to the system, its expected an array of size 3.
 * graph_name &rarr; The name of the graph, if empty will be applied to all graphs.
 
@@ -259,7 +259,7 @@ This function allows you to move the loaded graphs, his inputs are:
 ```javascript
 resetMove( graph_name );
 ```
-This function allows you to reset the move of the loaded graphs, his inputs are:
+This function allows you to reset the move of the loaded graphs. Its inputs are:
 * graph_name &rarr; The name of the graph, if empty the reset will be applied to all graphs.
 
 ### <a name="rotate_x">rotateX</a>
@@ -267,7 +267,7 @@ This function allows you to reset the move of the loaded graphs, his inputs are:
 ```javascript
 rotateX( rad, graph_name, updateRotation );
 ```
-This function allows you to apply a rotation in the X-axis of the loaded graphs, his inputs are:
+This function allows you to apply a rotation in the X-axis of the loaded graphs. Its inputs are:
 * rad &rarr; The angle, in radians, of the rotation.
 * graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
 * updateRotation &rarr; A function just in case that in your environment is needed to make a matrix update in a special way. [Know more about this function here :books:](#update_rotation)
@@ -277,7 +277,7 @@ This function allows you to apply a rotation in the X-axis of the loaded graphs,
 ```javascript
 rotateY( rad, graph_name, updateRotation );
 ```
-This function allows you to apply a rotation in the Y-axis of the loaded graphs, his inputs are:
+This function allows you to apply a rotation in the Y-axis of the loaded graphs. Its inputs are:
 * rad &rarr; The angle, in radians, of the rotation.
 * graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
 * updateRotation &rarr; A function just in case that in your environment is needed to make a matrix update in a special way. [Know more about this function here :books:](#update_rotation)
@@ -287,7 +287,7 @@ This function allows you to apply a rotation in the Y-axis of the loaded graphs,
 ```javascript
 rotateZ( rad, graph_name, updateRotation );
 ```
-This function allows you to apply a rotation in the Z-axis of the loaded graphs, his inputs are:
+This function allows you to apply a rotation in the Z-axis of the loaded graphs. Its inputs are:
 * rad &rarr; The angle, in radians, of the rotation.
 * graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
 * updateRotation &rarr; A function just in case that in your environment is needed to make a matrix update in a special way. [Know more about this function here :books:](#update_rotation)
@@ -297,7 +297,7 @@ This function allows you to apply a rotation in the Z-axis of the loaded graphs,
 ```javascript
 scale( scale, graph_name, updateScale );
 ```
-This function allows you to apply a scale in the XYZ-axis of the loaded graphs, his inputs are:
+This function allows you to apply a scale in the XYZ-axis of the loaded graphs. Its inputs are:
 * scale &rarr; The scale, is expected an array of length 3.
 * graph_name &rarr; The name of the graph, if empty the scale will be applied to all graphs.
 * updateScale &rarr; A function just in case that in your environment is needed to make a matrix update in a special way. [Know more about this function here :books:](#update_scale)
@@ -307,39 +307,39 @@ This function allows you to apply a scale in the XYZ-axis of the loaded graphs, 
 ```javascript
 resetTransforms( graph_name, updateScaleRotation );
 ```
-This function allows you to reset all the transformations applied to the loaded graphs, his inputs are:
+This function allows you to reset all the transformations applied to the loaded graphs. Its inputs are:
 * graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
 * updateScaleRotation &rarr; A function just in case that in your environment is needed to make a matrix update in a special way. [Know more about this function here :books:](#update_scale_rotation)
 
 ### <a name="update_rotation">updateRotation</a>
 
-This is a function that you have to implement, his definition has to be:
+This is a function that you have to implement. Its definition has to be:
 ```javascript
 updateRotation( id, modal, rotation );
 ```
-This function allows you to apply a custom update to the matrix, his inputs are:
+This function allows you to apply a custom update to the matrix. Its inputs are:
 * id &rarr; The id of the particle mesh that you put in the createParticleMesh function.
 * modal &rarr; The modal, in an array of length sixteen, with all the transformations applied.
 * rotation &rarr; All the applied rotations in XYZ, in a form of an array of length three.
 
 ### <a name="update_scale">updateScale</a>
 
-This is a function that you have to implement, his definition has to be:
+This is a function that you have to implement. Its definition has to be:
 ```javascript
 updateScale( id, modal, scale );
 ```
-This function allows you to apply a custom update to the matrix, his inputs are:
+This function allows you to apply a custom update to the matrix. Its inputs are:
 * id &rarr; The id of the particle mesh that you put in the createParticleMesh function.
 * modal &rarr; The modal, in an array of length sixteen, with all the transformations applied.
 * scale &rarr; All the applied scales in XYZ, in a form of an array of length three.
 
 ### <a name="update_scale_rotation">updateScaleRotation</a>
 
-This is a function that you have to implement, his definition has to be:
+This is a function that you have to implement. Its definition has to be:
 ```javascript
 updateScaleRotation( id, modal, rotation, scale );
 ```
-This function allows you to apply a custom update to the matrix, his inputs are:
+This function allows you to apply a custom update to the matrix. Its inputs are:
 * id &rarr; The id of the particle mesh that you put in the createParticleMesh function.
 * modal &rarr; The modal, in an array of length sixteen, with all the transformations applied.
 * rotation &rarr; All the applied rotations in XYZ, in a form of an array of length three.

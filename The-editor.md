@@ -14,7 +14,7 @@ On this page, I'm going to explain how the editor works. The covered topics will
 
 ## <a name="system">¿What is a graph-based system?</a>
 
-In a graf-based system, all the logic of the application works around a graph. Who is composed of a set of nodes, 
+In a graph-based system, all the logic of the application works around a graph. Who is composed of a set of nodes, 
 a node is a piece of code that receives some kind of input and generates an output.
 
 ![Node representation](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20editor/images/node_diagram.png)  

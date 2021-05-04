@@ -1,4 +1,4 @@
-The official support for Three.js allows a cleanly and easily way to import your particles.
+The official support for Three.js allows a cleanly and easy way to import your particles.
 
 ## Content
 * [Instalation](#instalation)
@@ -17,7 +17,7 @@ The official support for Three.js allows a cleanly and easily way to import your
 ## <a name="instalation">Instalation</a>
 You have to add to your three.js environment two files dixieAPI.js and threeDixie.js, you can find dixieApi.js [here](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/dixieApi.js) and threeDixie.js [here](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/ThreeDixie.js).
 
-In order to work properly threeDixie imports OBJLoader, an external module for load obj. So in order to include it properly, you must use the following structure:
+In order to work properly threeDixie imports OBJLoader, an external module for load obj. To include it properly, you must use the following structure:
 
 ```javascript
 //First load the API
@@ -41,7 +41,7 @@ import { ThreeDixie } from "https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trail
 <br/>
 
 ## <a name="implementation">Implementation</a>
-The implementation is very straightforward, with only four lines you'll be able to start rendering your particles.
+The implementation is very straightforward. With only four lines you'll be able to start rendering your particles.
 
 Inside your init function you have to create a ThreeDixie object, pass the scene and then use this object to load the graph:
 
@@ -50,7 +50,7 @@ let threeDixie = new ThreeDixie( scene );
 threeDixie.load( graph_url, graph_directory, graph_name, position );
 ```
 
-The threeDixie load function have the following inputs:
+The threeDixie load function has the following inputs:
 * graph_url &rarr; Where the JSON file is saved.
 * graph_directory &rarr; Where is the main folder where the mesh and atlas folder is saved.
 * graph_name &rarr; With which name you want to save the graph, if empty a default name will be set.
@@ -99,7 +99,7 @@ In this part, you will find some important functions that you maybe need:
 move( pos, graph_name );
 ```
 
-This function allows you to move the loaded graphs, his inputs are:
+This function allows you to move the loaded graphs. Its inputs are:
 * pos &rarr; The displacement that will be applied to the system, its expected an array of size 3.
 * graph_name &rarr; The name of the graph, if empty will be applied to all graphs.
 
@@ -108,7 +108,7 @@ This function allows you to move the loaded graphs, his inputs are:
 ```javascript
 resetMove( graph_name );
 ```
-This function allows you to reset the move of the loaded graphs, his inputs are:
+This function allows you to reset the move of the loaded graphs. Its inputs are:
 * graph_name &rarr; The name of the graph, if empty the reset will be applied to all graphs.
 
 ### <a name="rotate_x">rotateX</a>
@@ -116,7 +116,7 @@ This function allows you to reset the move of the loaded graphs, his inputs are:
 ```javascript
 rotateX( rad, graph_name );
 ```
-This function allows you to apply a rotation in the X-axis of the loaded graphs, his inputs are:
+This function allows you to apply a rotation in the X-axis of the loaded graphs. Its inputs are:
 * rad &rarr; The angle, in radians, of the rotation.
 * graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
 
@@ -125,7 +125,7 @@ This function allows you to apply a rotation in the X-axis of the loaded graphs,
 ```javascript
 rotateY( rad, graph_name );
 ```
-This function allows you to apply a rotation in the Y-axis of the loaded graphs, his inputs are:
+This function allows you to apply a rotation in the Y-axis of the loaded graphs. Its inputs are:
 * rad &rarr; The angle, in radians, of the rotation.
 * graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
 
@@ -134,7 +134,7 @@ This function allows you to apply a rotation in the Y-axis of the loaded graphs,
 ```javascript
 rotateZ( rad, graph_name );
 ```
-This function allows you to apply a rotation in the Z-axis of the loaded graphs, his inputs are:
+This function allows you to apply a rotation in the Z-axis of the loaded graphs. Its inputs are:
 * rad &rarr; The angle, in radians, of the rotation.
 * graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
 
@@ -143,7 +143,7 @@ This function allows you to apply a rotation in the Z-axis of the loaded graphs,
 ```javascript
 scaleXYZ( scale, graph_name );
 ```
-This function allows you to apply a scale in the XYZ-axis of the loaded graphs, his inputs are:
+This function allows you to apply a scale in the XYZ-axis of the loaded graphs. Its inputs are:
 * scale &rarr; The scale, is expected an array of length 3.
 * graph_name &rarr; The name of the graph, if empty the scale will be applied to all graphs.
 
@@ -152,6 +152,6 @@ This function allows you to apply a scale in the XYZ-axis of the loaded graphs, 
 ```javascript
 resetTransforms( graph_name );
 ```
-This function allows you to reset all the transformations applied to the loaded graphs, his inputs are:
+This function allows you to reset all the transformations applied to the loaded graphs. Its inputs are:
 * graph_name &rarr; The name of the graph, if empty the rotation will be applied to all graphs.
 

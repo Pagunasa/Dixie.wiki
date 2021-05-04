@@ -2,7 +2,7 @@
 * [:house: Welcome to Dixie](https://github.com/Pagunasa/tfg-gmj)
 
 ## How to use
-* [The editor](https://github.com/Pagunasa/tfg-gmj/wiki/The-editor)
-* [The Nodes](https://github.com/Pagunasa/tfg-gmj/wiki/The-nodes)
-* [Dixie API](https://github.com/Pagunasa/tfg-gmj/wiki/Dixie-API)
-* [ThreeDixie](https://github.com/Pagunasa/tfg-gmj/wiki/ThreeDixie)
+* [:art: The editor](https://github.com/Pagunasa/tfg-gmj/wiki/The-editor)
+* [:package: The Nodes](https://github.com/Pagunasa/tfg-gmj/wiki/The-nodes)
+* [:computer: Dixie API](https://github.com/Pagunasa/tfg-gmj/wiki/Dixie-API)
+* [:evergreen_tree::mouse2: ThreeDixie](https://github.com/Pagunasa/tfg-gmj/wiki/ThreeDixie)

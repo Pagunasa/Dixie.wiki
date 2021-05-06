@@ -37,6 +37,8 @@ On this page, I'm going to explain all the implemented nodes. In total, there ar
 
 This class covers all the _'basic'_  operations like define numbers, vectors, load textures...
 
+***
+
 ### <a name="c_number">Constant Number</a>
 This node allows you to create a constant number.
 
@@ -55,6 +57,7 @@ This node allows you to create a constant number.
 | -- | -- |
 | Number | Use this widget will modify the number property. |
 
+***
 
 ### <a name="r_number">Random Number</a>
 This node allows you to create a random number. The random number will be changed every frame.
@@ -75,6 +78,8 @@ This node allows you to create a random number. The random number will be change
 | Name | Type | Description |
 | -- | -- | -- |
 | Number| Float | The value of the random number. |
+
+***
 
 ### <a name="l_text">Load Texture</a>
 This node allows you to load a default texture for the particles of a system or load a custom one from local in that case, you will have to save it because the next time you load the graph, you will need it. Instead of loading a normal texture, atlas and animated textures are supported.
@@ -105,6 +110,8 @@ This node allows you to load a default texture for the particles of a system or 
 | Animated texture | This widget will modify the animated property. |
 | Animation loop | This widget will modify the anim_loop property. |
 | Animation time | This widget will modify the anim_duration property. |
+
+***
 
 ### <a name="l_mesh">Load Mesh</a>
 This node allows you to load a default mesh or load from the internet using an URL. In that case, you will have to save it because the next time you load the graph, you will need it.
@@ -138,6 +145,8 @@ This node allows you to load a default mesh or load from the internet using an U
 | Select mesh | On click this button a modal will be displayed to select the mesh.  |
 | Show mesh | This widget will modify the visibility property. |
 
+***
+
 ### <a name="equation">Equation</a>
 This node allows you to create an equation adding points when you click on the black canvas and move them by dragging it. The equation can be used for the modify property node instead of the linear one. A point on the top equals the value to achieve and, on the bottom, the original one.
 
@@ -151,6 +160,7 @@ This node allows you to create an equation adding points when you click on the b
 | -- | -- | -- |
 | Equation | Equation | The equation object. |
 
+***
 
 ### <a name="vector_2">Vector 2</a>
 This node allows you to create a vector of two components.
@@ -172,6 +182,8 @@ This node allows you to create a vector of two components.
 | -- | -- | -- |
 | Vec2 | Vector2 | The Vector2 filled. |
  
+***
+
 ### <a name="vector_3">Vector 3</a>
 This node allows you to create a vector of three components.
 
@@ -193,6 +205,8 @@ This node allows you to create a vector of three components.
 | Name | Type | Description |
 | -- | -- | -- |
 | Vec3 | Vector3 | The Vector3 filled. |
+
+***
 
 ### <a name="vector_4">Vector 4</a>
 This node allows you to create a vector of four components.
@@ -218,6 +232,8 @@ This node allows you to create a vector of four components.
 | -- | -- | -- |
 | Vec4 | Vector4 | The Vector4 filled. |
 
+***
+
 ### <a name="color_picker">Color Picker</a>
 This node allows you to create an RGBA color.
 
@@ -240,9 +256,12 @@ This node allows you to create an RGBA color.
 | Alpha | This widget will modify the alpha component of the color.  |
 
 <br/>
+<br/>
 
 ## <a name="spawn">Spawn</a>
 This class manage the nodes for spawn particles.
+
+***
 
 ### <a name="emitter">Emitter</a>
 This node allows defining some default values for the particle system.
@@ -284,6 +303,8 @@ This node allows defining some default values for the particle system.
 | Destination blending factor| This widget will modify the dst_bfact property.  |
 | Origin | This widget will modify the origin property.  |
 
+***
+
 ### <a name="sub_emitter">Sub Emitter</a>
 This node allows defining a customizable sub emitter given a system and a condition. The particles will spawn when the condition is meted, by default is when a particle dies.
 
@@ -307,9 +328,12 @@ This node allows defining a customizable sub emitter given a system and a condit
 | Emitter | Emitter |  The emitter object. |
 
 <br/>
+<br/>
 
 ## <a name="init">Init</a>
 This class covers all the nodes for set the initial values to the particles.
+
+***
 
 ### <a name="init_particles">Initialize Particles</a>
 This node initializes every particle of the emitter or sub emitter, given some particle data in the case that no data is given some default values will be used.
@@ -324,6 +348,8 @@ This node initializes every particle of the emitter or sub emitter, given some p
 | Name | Type | Description |
 | -- | -- | -- |
 | Particle system | ParticleSystem| The particle system object. |
+
+***
 
 ### <a name="p_data">Particle Data</a>
 This node allows defining the values of the particles and assigns a texture to them.
@@ -357,9 +383,12 @@ This node allows defining the values of the particles and assigns a texture to t
 | Particle data | ParticleData | The particle data object. |
 
 <br/>
+<br/>
 
 ## <a name="forces">Forces</a>
 Inside this class, they are all the implemented external forces that can be applied to the system.
+
+***
 
 ### <a name="gravity">Gravity</a>
 This node creates a global force that affects all the particles of a given system. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
@@ -386,6 +415,8 @@ _Gravity showcase._
 | Name | Type | Description |
 | -- | -- | -- |
 | Particle system | ParticleSystem | The particle system object. |
+
+***
 
 ### <a name="vortex">Vortex</a>
 This node creates a circular force that affects the particles of a given system depends on how far they are from the origin of the vortex. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
@@ -421,6 +452,8 @@ _Vortex showcase._
 | Name | Description |
 | -- | -- |
 | Show vortex | This widget will enable/disable the visibility of the vortex.  |
+
+***
 
 ### <a name="magnet_point">Magnet Point</a>
 This node defines a point that creates a force repelling or attracting the particles of a given system depends on how far they are from their origin. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
@@ -458,9 +491,12 @@ _Magnet point showcase._
 | Show magnet point | This widget will enable/disable the visibility of the magnet point.  |
 
 <br/>
+<br/>
 
 ## <a name="conditions">Conditions</a>
 This class have nodes for manage the conditions.
+
+***
 
 ### <a name="c_conditions">Create Condition</a>
 This node defines a condition and checks for every particle in the system if it's meted. It will only check for sub emitter particles if the connection comes from a init node that initializes his particles.
@@ -497,6 +533,8 @@ Speed, Life time and Size will never be present simultaneously, it will depend o
 | Condition | This widget will modify the condition property.  |
 | One time condition | This widget will modify the is_one_time property.  |
 
+***
+
 ### <a name="m_conditions">Merge Conditions</a>
 This node allows merging two conditions and checks what particles met the new condition.
 
@@ -522,9 +560,12 @@ This node allows merging two conditions and checks what particles met the new co
 | Merge mode | This widget will modify the merge_mode property.  |
 
 <br/>
+<br/>
 
 ## <a name="modify">Modify</a>
 This class cover all the properties modifications.
+
+***
 
 ### <a name="m_property">Modify Property</a>
 This node allows modifying one property of the particles given a condition and an equation. By default, the condition is true for all the particles, and the equation is linear. It will only modify properties for sub emitter particles if the connection comes from a init node that initializes his particles.

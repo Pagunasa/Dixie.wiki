@@ -1,1 +1,1 @@
-<center>:point_up: Return to the top :point_up:</center>
+<p style="text-align: center;">:point_up: Return to the top :point_up:</p>

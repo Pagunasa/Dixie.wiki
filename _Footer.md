@@ -1,1 +1,1 @@
-<div align="center"><a href="#title">:point_up: Return to the top :point_up:</a></div>
+<div align="center"><a href="#title">:point_up: Back to top :point_up:</a></div>

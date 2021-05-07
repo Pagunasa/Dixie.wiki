@@ -31,7 +31,7 @@ The interface is divided into three principal parts:
 
 _Dixie interface._  
 
-1. Navbar: positioned on the top of the interface, here you can find the buttons for load and save the work, for play, reset and stop the particle simulation and the display of the demos and help.
+1. Navigation bar: positioned on the top of the interface, here you can find the buttons for load and save the work, for play, reset and stop the particle simulation and the display of the demos and help.
 2. Graph canvas: positioned on the left side of the interface, you can use it to add, delete, and edit the graph's nodes.
 3. WebGL canvas: positioned on the right side of the interface, this canvas allows you to see in real-time the particle changes and you can find the buttons for editing the background and the visibility and colour of the grid and the particle line projection.
 

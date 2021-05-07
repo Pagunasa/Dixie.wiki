@@ -3,7 +3,6 @@
 **NOTE:** If you have doubts while working you can just make a double left-click on the node and all his information will be displayed. To see information about his properties just hover it and a panel with a description will be showed.
 
 ## Contents
-
 * [Basic](#basic)
 	 * [Constant Number](#c_number)
 	 * [Random Number](#r_number)

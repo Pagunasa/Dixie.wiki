@@ -1,5 +1,4 @@
-
-On this page, I'm going to explain all the implemented nodes. In total, there are a set of six principal classes.
+<a name="title">On this page, I'm going to explain all the implemented nodes. In total, there are a set of six principal classes.</a>
 
 **NOTE:** If you have doubts while working you can just make a double left-click on the node and all his information will be displayed. To see information about his properties just hover it and a panel with a description will be showed.
 

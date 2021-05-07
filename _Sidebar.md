@@ -1,5 +1,6 @@
 ## About Dixie
 * [:house: Welcome to Dixie](https://github.com/Pagunasa/tfg-gmj#welcome-to-dixie)
+* [:handshake: Acknowledgements](https://github.com/Pagunasa/tfg-gmj/Acknowledgements)
 
 ## How to use
 * [:art: The editor](https://github.com/Pagunasa/tfg-gmj/wiki/The-editor)

@@ -1,5 +1,7 @@
 <a name="title"> On this page, I'm going to explain how the editor works. The covered topics will be: </a>
 
+## Contents
+
 * [¿What is a graph-based system?](#system)
 * [Interface](#interface)
 * [Graph canvas controls](#gc_controls)

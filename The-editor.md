@@ -7,6 +7,7 @@
 * [Camera controls](#c_controls)
 * [Nodes](#nodes)
     * [Interface](#n_interface)
+    * [Node panel](#n_panel)
     * [How to connect nodes](#nodes_connect)
 * [Your first emitter](#f_graph)
 * [Loading, saving and exporting](#take_away)
@@ -98,6 +99,20 @@ The nodes interface is divided into four parts:
 2. Inputs &rarr; Positioned on the left of the interface you can find all the inputs of the node.
 3. Outputs &rarr; Positioned on the right of the interface you can find all the outputs of the node.
 4. Widgets &rarr; Positioned on the bottom of the interface you can find the widgets of the node.
+
+### <a name="n_panel">Node panel</a>
+
+The following panel is displayed when you do a double left-click on a node:
+
+![Node panel](https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20editor/images/node_panel.png)  
+_Node panel._
+
+The nodes panel interface is divided into five parts:
+1. Title &rarr; Position on the top of the panel you can find the title of the node.
+2. Close button &rarr; A button to close the panel, you can close it by pressing <kbd>Esc<kbd>
+3. Description &rarr; A brief description of what the node does.
+4. Properties &rarr; A list of the node's properties with a description, displayed when hovering a property.
+5. Delete button &rarr; This button deletes the node.
 
 ### <a name="nodes_connect">How to connect nodes</a>
 

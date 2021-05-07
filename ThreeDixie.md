@@ -1,6 +1,6 @@
 <a name="title">The official support for Three.js allows a cleanly and easy way to import your particles.</a>
 
-## Content
+## Contents
 * [Instalation](#instalation)
 * [Implementation](#implementation)
 * [Important functions](#imp_func)

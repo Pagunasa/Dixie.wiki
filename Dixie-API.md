@@ -1,6 +1,6 @@
 <a name="title">The API gives you a fully customizable way to import the work done in the editor to your Javascript environment.</a>
 
-## Content
+## Contents
 * [Instalation](#instalation)
 * [DixieGlobals](#dixie_globals)
 * [Implementation](#implementation)

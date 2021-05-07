@@ -1,4 +1,4 @@
-The official support for Three.js allows a cleanly and easy way to import your particles.
+<a name="title">The official support for Three.js allows a cleanly and easy way to import your particles.</a>
 
 ## Content
 * [Instalation](#instalation)

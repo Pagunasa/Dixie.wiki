@@ -127,7 +127,7 @@ createParticleMesh( buffers, src_bfact, dst_bfact, set_id, t_modal );
 Where his inputs are:
 
 * buffers &rarr; A list of objects that contains all the data about the buffers. Every object has the following fields:
-    * name &rarr; The name of the vertex.
+    * name &rarr; The name of the buffer.
     * inShader &rarr; What is the expected name in the default shaders.
     * size &rarr; The size of the buffer.
     * type &rarr; The expected type of the buffer data.

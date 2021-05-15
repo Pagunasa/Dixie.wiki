@@ -168,7 +168,7 @@ loadMesh( meshURL, toSaveMesh, toSaveVertices, meshInGraph );
 
 Where his inputs are:
 
-* meshsURL &rarr; The URL of the origin mesh.
+* meshURL &rarr; The URL of the origin mesh.
 * toSaveMesh &rarr; A string that represents where is needed to be saved the mesh.
 * toSaveVertices &rarr; A string that represents where is needed to be saved the mesh vertices.
 * meshInGraph &rarr; Where the mesh and the vertices will be saved.

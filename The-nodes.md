@@ -454,7 +454,7 @@ _Vortex showcase._
 ***
 
 ### <a name="magnet_point">Magnet Point</a>
-This node defines a point that creates a force repelling or attracting the particles of a given system depends on how far they are from their origin. It will only affect a sub emitter if the connection comes from a init node that initializes his particles.
+This node defines a point that creates a force repelling or attracting the particles of a given system depends on how far they are from their origin. It will only affect a sub emitter if the connection comes from a init node that initializes its particles.
 
 <img src="https://github.com/Pagunasa/tfg-gmj/blob/master/wiki_media/The%20nodes/gif/magnetNode.gif" alt="Magnet point showcase" width="350"/>  
 
@@ -466,7 +466,7 @@ _Magnet point showcase._
 | Particle system | ParticleSystem | The particle system in which particles will be affected by the magnet point. |
 | Condition | Condition | The condition when the particles will be affected by the magnet point. |
 | Position | Vector3 | The origin of the magnet point. |
-| Strength | Float | The strength that will displace the particles. If is positive will repel and negative attract. |
+| Strength | Float | The strength that will displace the particles. If is positive will attract and negative repel. |
 | Scale | Float | The magnet point area of effect. | 
 | Color | Color | The color of the magnet point. |
 

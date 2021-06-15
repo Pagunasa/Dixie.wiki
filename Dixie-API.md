@@ -116,7 +116,7 @@ dixie.update(dt, eye, getBufferData, uploadBuffers, orderSystems);
 
 ## <a name="to_imp_functions">Functions you have to implement</a>
 
-### <a name="create_paticle_mesh">createParticleMesh</a>
+### <a name="create_particle_mesh">createParticleMesh</a>
 
 The function has the work to create a mesh for the particles with all the needed buffers. Its definition has to be:
 

@@ -15,13 +15,13 @@
 <br/>
 
 ## <a name="instalation">Instalation</a>
-You have to add to your three.js environment two files dixieAPI.js and threeDixie.js, you can find dixieApi.js [here](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/dixieApi.js) and threeDixie.js [here](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/ThreeDixie.js).
+You have to add to your three.js environment two files dixieAPI.js and threeDixie.js, you can find dixieApi.js [here](https://github.com/Pagunasa/Dixie/blob/Dixie-Trails%26Animations/api/dixieApi.js) and threeDixie.js [here](https://github.com/Pagunasa/Dixie/blob/Dixie-Trails%26Animations/api/ThreeDixie.js).
 
 In order to work properly threeDixie imports OBJLoader, an external module for load obj. To include it properly, you must use the following structure:
 
 ```javascript
 //First load the API
-<script type="text/javascript" src="https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/dixieApi.js"></script>;
+<script type="text/javascript" src="https://github.com/Pagunasa/Dixie/blob/Dixie-Trails%26Animations/api/dixieApi.js"></script>;
 
 //Then your main
 <script type="module">
@@ -35,7 +35,7 @@ And inside your main use the import clause:
 //Importing three.js
 import * as THREE from 'https://threejs.org/build/three.module.js';
 //importing threeDixie
-import { ThreeDixie } from "https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/ThreeDixie.js"
+import { ThreeDixie } from "https://github.com/Pagunasa/Dixie/blob/Dixie-Trails%26Animations/api/ThreeDixie.js"
 ```
 
 <br/>
@@ -84,8 +84,8 @@ And inside animation, when the update function is called you can directly put cl
 threeDixie.update( clock.getDelta(), camera );
 ```
 
-* [**:stars: See the demo :stars:**](https://pagunasa.github.io/tfg-gmj/api/ThreeDixie%20Implementation/index)
-* [**:stars: My fully main.js implementation is available here :stars:**](https://github.com/Pagunasa/tfg-gmj/blob/master/api/ThreeDixie%20Implementation/main.js)
+* [**:stars: See the demo :stars:**](https://pagunasa.github.io/Dixie/api/ThreeDixie%20Implementation/index)
+* [**:stars: My fully main.js implementation is available here :stars:**](https://github.com/Pagunasa/Dixie/blob/master/api/ThreeDixie%20Implementation/main.js)
 
 <br/>
 

@@ -26,10 +26,10 @@
 
 ## <a name="instalation">Instalation</a>
 
-You only have to include in your HTML the file dixieApi.js, which can be found [here](https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/dixieApi.js). It doesn't require any other file to work, just your environment!
+You only have to include in your HTML the file dixieApi.js, which can be found [here](https://github.com/Pagunasa/Dixie/blob/Dixie-Trails%26Animations/api/dixieApi.js). It doesn't require any other file to work, just your environment!
 
 ``` javascript
-<script type="text/javascript" src="https://github.com/Pagunasa/tfg-gmj/blob/Dixie-Trails%26Animations/api/dixieApi.js"></script>
+<script type="text/javascript" src="https://github.com/Pagunasa/Dixie/blob/Dixie-Trails%26Animations/api/dixieApi.js"></script>
 ```
 <br/>  
 

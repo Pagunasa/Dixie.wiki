@@ -9,15 +9,12 @@
 	 * [Load Texture](#l_text)
 	 * [Load Mesh](#l_mesh)
 	 * [Equation](#equation)
-	 * [Vector 2](#vector_2)
 	 * [Vector 3](#vector_3)
-	 * [Vector 4](#vector_4)
 	 * [Color Picker](#color_picker)
 * [Spawn](#spawn)
 	 * [Emitter](#emitter)
 	 * [Sub Emitter](#sub_emitter)
 * [Init](#init)
-	 * [Initialize Particles](#init_particles)
 	 * [Particle Data](#p_data)
 * [Forces](#forces)
 	 * [Gravity](#gravity)
@@ -160,28 +157,6 @@ This node allows you to create an equation adding points when you click on the b
 
 ***
 
-### <a name="vector_2">Vector 2</a>
-This node allows you to create a vector of two components.
-
-**Inputs**
-| Name | Type | Description |
-| -- | -- | -- |
-| X | Float | The value of the x component. |
-| Y | Float | The value of the y component. |
-
-**Properties**
-| Name | Type | Description |
-| -- | -- | -- |
-| x | Float | The value of the x component. |
-| y | Float | The value of the y component. |
-
-**Outputs**
-| Name | Type | Description |
-| -- | -- | -- |
-| Vec2 | Vector2 | The Vector2 filled. |
- 
-***
-
 ### <a name="vector_3">Vector 3</a>
 This node allows you to create a vector of three components.
 
@@ -203,32 +178,6 @@ This node allows you to create a vector of three components.
 | Name | Type | Description |
 | -- | -- | -- |
 | Vec3 | Vector3 | The Vector3 filled. |
-
-***
-
-### <a name="vector_4">Vector 4</a>
-This node allows you to create a vector of four components.
-
-**Inputs**
-| Name | Type | Description |
-| -- | -- | -- |
-| X | Float | The value of the x component. |
-| Y | Float | The value of the y component. |
-| Z | Float | The value of the z component. |
-| W | Float | The value of the w component. |
-
-**Properties**
-| Name | Type | Description |
-| -- | -- | -- |
-| x | Float | The value of the x component. |
-| y | Float | The value of the y component. |
-| z | Float | The value of the z component. |
-| w | Float | The value of the w component. |
-
-**Outputs**
-| Name | Type | Description |
-| -- | -- | -- |
-| Vec4 | Vector4 | The Vector4 filled. |
 
 ***
 
@@ -330,22 +279,6 @@ This node allows defining a customizable sub emitter given a system and a condit
 
 ## <a name="init">Init</a>
 This class covers all the nodes for set the initial values to the particles.
-
-***
-
-### <a name="init_particles">Initialize Particles</a>
-This node initializes every particle of the emitter or sub emitter, given some particle data in the case that no data is given some default values will be used.
-
-**Inputs**
-| Name | Type | Description |
-| -- | -- | -- |
-| Emitter | Emitter | The emitter which particles will be initialized. |
-| Particle data | ParticleData | The data for initializing the particles. |
-
-**Outputs**
-| Name | Type | Description |
-| -- | -- | -- |
-| Particle system | ParticleSystem| The particle system object. |
 
 ***
 
